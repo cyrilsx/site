@@ -1,6 +1,6 @@
 ---
 title: "Les styles d'apprentissage : un mythe tenace"
-date: 2026-12-11T18:30:00+01:00
+date: 2026-12-11T08:30:00+01:00
 tags: [pédagogie, cognition, neurosciences]
 ---
 # « Votre enfant, il doit plutôt kinesthésique »
